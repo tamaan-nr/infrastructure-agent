@@ -6,4 +6,4 @@
 # OS, newrelic_plugin_version, fluent-bit
 
 linux,3.14.1
-windows,3.14.1,5.1.5
+windows,3.14.1,5.2.1
